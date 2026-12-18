@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Hansheng Zeng is a junior studying Computer Science at The University of Hong Kong with research experience at Johns Hopkins University, working on multimodal learning, AI agents, and spatiotemporal prediction."
+      content="Hansheng Zeng is a final-year Computer Science undergraduate at the University of Hong Kong researching reliable AI agents, multimodal reasoning, and efficient machine learning, with research experience at JHU, NUS, HKU, and ICT, CAS."
     />
     <meta
       name="keywords"
-      content="Hansheng Zeng, multimodal learning, AI agents, spatiotemporal prediction, Johns Hopkins University, The University of Hong Kong"
+      content="Hansheng Zeng, reliable AI agents, GUI agents, multimodal reasoning, efficient machine learning, AAAI 2027, Johns Hopkins University, National University of Singapore, The University of Hong Kong"
     />
     <meta name="author" content="Hansheng Zeng" />
     <meta name="theme-color" content="#ffffff" />
@@ -17,7 +17,7 @@
     <meta property="og:title" content="Hansheng Zeng Academic Homepage" />
     <meta
       property="og:description"
-      content="Research in multimodal learning, AI agents, and spatiotemporal prediction."
+      content="Research in reliable AI agents, multimodal reasoning, and efficient machine learning."
     />
     <meta property="og:url" content="https://hanson1331.github.io/" />
     <meta
@@ -27,6 +27,28 @@
     <link rel="canonical" href="https://hanson1331.github.io/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      .bio + .bio { margin-top: 14px; }
+      .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+      .research-card { border: 1px solid var(--line); border-radius: 6px; padding: 20px; background: #fbfcfd; }
+      .research-card h3, .ongoing-item h3 { margin: 0 0 9px; color: #192a40; font: 700 1.18rem/1.35 Georgia, "Times New Roman", serif; }
+      .research-card p, .ongoing-item p { margin: 0 0 12px; color: #526171; font-size: .93rem; line-height: 1.6; }
+      .research-context, .ongoing-item .research-context { display: block; color: var(--blue); font-size: .82rem; font-weight: 700; line-height: 1.5; }
+      .ongoing-list { display: grid; gap: 0; }
+      .ongoing-item { border-top: 1px solid var(--line); padding: 22px 0 12px; }
+      .ongoing-item p:last-child { margin-bottom: 0; }
+      .news-list strong { color: #192a40; }
+      .result-preview { background: var(--blue-soft); text-align: center; }
+      .result-preview-inner { width: 100%; padding: 18px; }
+      .result-kicker { margin: 0 0 12px; color: var(--blue); font-size: .75rem; font-weight: 750; letter-spacing: .08em; }
+      .result-number { margin: 0 0 8px; color: var(--blue-dark); font-size: clamp(1.4rem, 3vw, 2.25rem); font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .result-number span { color: var(--blue); font-weight: 400; }
+      .result-preview figcaption { color: #344252; font-size: .9rem; font-weight: 650; }
+      .result-context { margin: 8px 0 0; color: var(--muted); font-size: .78rem; }
+      .paper-links a[aria-disabled="true"] { color: var(--muted); cursor: default; }
+      @media (max-width: 780px) { .research-grid { grid-template-columns: 1fr; gap: 12px; } }
+      @media (max-width: 600px) { .topbar-inner { gap: 12px; } .topbar nav { gap: 10px; flex-wrap: wrap; justify-content: flex-end; } .site-name { font-size: .92rem; } .footer-inner { gap: 12px; } }
+    </style>
     <title>Hansheng Zeng Academic Homepage</title>
     <script type="application/ld+json">
       {
@@ -55,8 +77,9 @@
           "url": "https://www.berkeley.edu/"
         },
         "knowsAbout": [
-          "Multimodal learning",
-          "AI agents",
+          "Reliable AI agents",
+          "Multimodal reasoning",
+          "Efficient machine learning",
           "Spatiotemporal prediction"
         ],
         "sameAs": [
@@ -77,6 +100,7 @@
           <a class="site-name" href="#top">Hansheng Zeng</a>
           <nav aria-label="Primary navigation">
             <a href="#about">About</a>
+            <a href="#research">Research</a>
             <a href="#news">News</a>
             <a href="#publications">Publications</a>
           </nav>
@@ -98,93 +122,37 @@
           <div class="intro-copy">
             <h1 id="intro-title">Hansheng Zeng <span>曾瀚圣</span></h1>
             <p class="position">
-              Junior Computer Science Student · The University of Hong Kong
+              Final-year Computer Science Undergraduate · The University of Hong Kong
             </p>
             <p class="bio">
-              Hi, I am Hansheng Zeng, a junior studying Computer Science at
-              <a href="https://www.hku.hk/" target="_blank" rel="noopener noreferrer"
-                >The University of Hong Kong</a
-              >. I was a visiting student in Computer Science through Berkeley
-              Global Access at
-              <a
-                href="https://www.berkeley.edu/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >University of California, Berkeley</a
-              >
-              in Spring 2026, and attended the GLOBEX Julmester Program at the
-              College of Engineering,
-              <a
-                href="https://english.pku.edu.cn/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Peking University</a
-              >
-              in Summer 2024. As a Visiting Undergraduate Scholar in the
-              Department of Computer Science at
-              <a href="https://www.jhu.edu/" target="_blank" rel="noopener noreferrer"
-                >Johns Hopkins University</a
-              >, I work on multimodal learning with
-              <strong
-                ><a
-                  href="https://www.cs.jhu.edu/faculty/alan-yuille/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Prof. Alan Yuille</a
-                ></strong
-              >
-              at the
-              <strong
-                ><a
-                  href="https://www.cs.jhu.edu/~ayuille1/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Computational Cognition, Vision, and Learning Group</a
-                ></strong
-              >. At
-              <a href="https://www.hku.hk/" target="_blank" rel="noopener noreferrer"
-                >The University of Hong Kong</a
-              >, I work on AI agents with
-              <strong
-                ><a
-                  href="https://datascience.hku.hk/people/chao-huang/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Prof. Chao Huang</a
-                ></strong
-              >
-              at the
-              <strong
-                ><a
-                  href="https://sites.google.com/view/chaoh/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Data Intelligence Lab@HKU</a
-                ></strong
-              >. Previously, I conducted research on long-horizon GUI agents at the
-              <a href="https://www.nus.edu.sg/" target="_blank" rel="noopener noreferrer"
-                >National University of Singapore</a
-              >
-              under the supervision of
-              <strong
-                ><a
-                  href="https://muzishen.github.io/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Dr. Fei Shen</a
-                ></strong
-              >. I also work on spatiotemporal prediction with
-              <strong
-                ><a
-                  href="https://winycg.github.io/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Prof. Chuanguang Yang</a
-                ></strong
-              >
-              at the Institute of Computing Technology, Chinese Academy of
-              Sciences (ICT, CAS). My research interests include multimodal
-              learning, AI agents, and spatiotemporal prediction.
+              I am a final-year undergraduate studying Computer Science at
+              <a href="https://www.hku.hk/" target="_blank" rel="noopener noreferrer">The University of Hong Kong</a>.
+              I was a visiting student in Computer Science through Berkeley Global Access at
+              <a href="https://www.berkeley.edu/" target="_blank" rel="noopener noreferrer">UC Berkeley</a>
+              in Spring 2026 and attended the GLOBEX Julmester Program at
+              <a href="https://english.pku.edu.cn/" target="_blank" rel="noopener noreferrer">Peking University</a>
+              in Summer 2024.
+            </p>
+            <p class="bio">
+              My research interests lie in <strong>AI agents, multimodal reasoning, and efficient machine learning</strong>.
+              I am particularly interested in building reliable agents that can reason about their environments,
+              recognize when they have sufficient evidence, and act appropriately in long-horizon tasks.
+            </p>
+            <p class="bio">
+              As a Visiting Undergraduate Scholar at
+              <a href="https://www.jhu.edu/" target="_blank" rel="noopener noreferrer">Johns Hopkins University</a>,
+              I work on multimodal reasoning with
+              <strong><a href="https://www.cs.jhu.edu/faculty/alan-yuille/" target="_blank" rel="noopener noreferrer">Prof. Alan Yuille</a></strong>
+              in the <a href="https://www.cs.jhu.edu/~ayuille1/" target="_blank" rel="noopener noreferrer">Computational Cognition, Vision, and Learning Group</a>.
+              At HKU, I work on AI agents with
+              <strong><a href="https://datascience.hku.hk/people/chao-huang/" target="_blank" rel="noopener noreferrer">Prof. Chao Huang</a></strong>
+              at the <a href="https://sites.google.com/view/chaoh/" target="_blank" rel="noopener noreferrer">Data Intelligence Lab</a>.
+              Previously, I studied long-horizon GUI agents at the
+              <a href="https://www.nus.edu.sg/" target="_blank" rel="noopener noreferrer">National University of Singapore</a>
+              under <strong><a href="https://muzishen.github.io/" target="_blank" rel="noopener noreferrer">Dr. Fei Shen</a></strong>,
+              and conducted research on spatiotemporal learning at the Institute of Computing Technology,
+              Chinese Academy of Sciences (ICT, CAS), with
+              <strong><a href="https://winycg.github.io/" target="_blank" rel="noopener noreferrer">Prof. Chuanguang Yang</a></strong>.
             </p>
 
             <div class="profile-links" aria-label="Contact and academic profiles">
@@ -217,24 +185,49 @@
           </div>
         </section>
 
+        <section class="section" id="research" aria-labelledby="research-title">
+          <h2 id="research-title">Research Interests</h2>
+          <div class="research-grid">
+            <article class="research-card">
+              <h3>Reliable AI Agents</h3>
+              <p>Long-horizon GUI agents, action readiness, temporal precondition learning, and reliable task execution.</p>
+              <span class="research-context">NUS · AAAI 2027</span>
+            </article>
+            <article class="research-card">
+              <h3>Multimodal Reasoning &amp; Agent Interfaces</h3>
+              <p>Visual reasoning, task-conditioned information utility, and adaptive interfaces for human-agent interaction.</p>
+              <span class="research-context">JHU · HKU</span>
+            </article>
+            <article class="research-card">
+              <h3>Efficient Machine Learning</h3>
+              <p>Spatiotemporal forecasting, state-space models, diffusion models, and knowledge distillation.</p>
+              <span class="research-context">ICT, CAS · KBS · ICCV</span>
+            </article>
+          </div>
+        </section>
+
         <section class="section" id="news" aria-labelledby="news-title">
           <h2 id="news-title">News</h2>
           <ul class="news-list">
             <li>
               <time datetime="2026">2026</time>
-              <span>Our paper on long-horizon GUI agents was accepted at AAAI 2027 (co-first author, listed first). 🎉</span>
+              <span>Our paper on long-horizon GUI agents was accepted at <strong>AAAI 2027</strong> (co-first author, listed first). 🎉</span>
             </li>
             <li>
               <time datetime="2026">2026</time>
-              <span>Our paper on reinforcement learning-driven K-space sampling was published in IEEE TETCI (co-first author). 🎉</span>
+              <span>Our paper on reinforcement learning-driven K-space sampling was published in <strong>IEEE TETCI</strong> (co-first author). 🎉</span>
             </li>
             <li>
               <time datetime="2025">2025</time>
-              <span>Our paper on frequency-aligned knowledge distillation for spatiotemporal forecasting appeared at ICCV 2025. 🎉</span>
+              <span>Our paper on frequency-aligned knowledge distillation for spatiotemporal forecasting appeared at <strong>ICCV 2025</strong>. 🎉</span>
             </li>
             <li>
               <time datetime="2025">2025</time>
-              <span>My first-author paper on Mamba and Diffusion Transformers for spatiotemporal prediction was published in Knowledge-Based Systems (KBS). 🎉</span>
+              <span>My first-author paper on Mamba and Diffusion Transformers for spatiotemporal prediction was published in <strong>Knowledge-Based Systems (KBS)</strong>. 🎉</span>
+            </li>
+            <li>
+              <time datetime="2024">2024</time>
+              <span>Our team ranked <strong>10th out of 365 teams (Top 3%)</strong> in the KDD Cup 2024 WhoIsWho-IND Challenge. 🎉</span>
             </li>
           </ul>
         </section>
@@ -252,10 +245,13 @@
 
           <div class="publication-list">
             <article class="publication publication-aaai">
-              <figure class="publication-image">
-                <figcaption style="color: var(--muted); font-size: 0.89rem;">
-                  Figure coming soon
-                </figcaption>
+              <figure class="publication-image result-preview" aria-label="Summary of reported premature-commitment rates">
+                <div class="result-preview-inner">
+                  <p class="result-kicker">TCPL · AAAI 2027</p>
+                  <p class="result-number">42.1% <span aria-hidden="true">→</span> 12.6%</p>
+                  <figcaption>Premature-commitment rate</figcaption>
+                  <p class="result-context">Across four interactive environments</p>
+                </div>
               </figure>
               <div class="publication-copy">
                 <span class="paper-label">Co-first Author (Listed First)</span>
@@ -274,9 +270,10 @@
                   <a aria-disabled="true" title="Coming soon">[code]</a>
                 </div>
                 <p class="paper-note">
-                  We learn a lightweight readiness critic from temporal
-                  counterfactual state pairs to reduce premature commitment
-                  actions in long-horizon GUI workflows.
+                  We introduce Temporal Counterfactual Precondition Learning (TCPL)
+                  to distinguish action availability from task readiness, reducing
+                  premature commitments from <strong>42.1% to 12.6%</strong> across
+                  four interactive environments without retraining the underlying GUI agent.
                 </p>
               </div>
             </article>
@@ -330,7 +327,7 @@
                 />
               </figure>
               <div class="publication-copy">
-                <span class="paper-label">ICCV 2025</span>
+                <span class="paper-label">Co-author</span>
                 <h3>
                   Frequency-Aligned Knowledge Distillation for Lightweight
                   Spatiotemporal Forecasting
@@ -405,6 +402,22 @@
                   acquisition efficiency and segmentation quality.
                 </p>
               </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="ongoing-research" aria-labelledby="ongoing-title">
+          <h2 id="ongoing-title">Ongoing Research</h2>
+          <div class="ongoing-list">
+            <article class="ongoing-item">
+              <h3>Generation-Aided Visual Reasoning</h3>
+              <p class="research-context">Johns Hopkins University · Alan Yuille's Research Group</p>
+              <p>Investigating when generated intermediate visual representations provide useful evidence for multimodal reasoning.</p>
+            </article>
+            <article class="ongoing-item">
+              <h3>Just-in-Time User Interfaces for AI Agents</h3>
+              <p class="research-context">The University of Hong Kong · Data Intelligence Lab</p>
+              <p>Exploring adaptive interfaces that enable AI agents to elicit user input and support reliable human-agent interaction.</p>
             </article>
           </div>
         </section>
@@ -518,7 +531,7 @@
 
       <footer>
         <div class="page-width footer-inner">
-          <span>© 2026 Hansheng Zeng</span>
+          <span>© 2026 Hansheng Zeng · Last updated December 2026</span>
           <a href="#top">Back to top ↑</a>
         </div>
       </footer>
