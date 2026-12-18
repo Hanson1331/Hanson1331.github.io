@@ -33,18 +33,12 @@
       .research-card { border: 1px solid var(--line); border-radius: 6px; padding: 20px; background: #fbfcfd; }
       .research-card h3, .ongoing-item h3 { margin: 0 0 9px; color: #192a40; font: 700 1.18rem/1.35 Georgia, "Times New Roman", serif; }
       .research-card p, .ongoing-item p { margin: 0 0 12px; color: #526171; font-size: .93rem; line-height: 1.6; }
+      .research-card p { margin-bottom: 0; }
       .research-context, .ongoing-item .research-context { display: block; color: var(--blue); font-size: .82rem; font-weight: 700; line-height: 1.5; }
       .ongoing-list { display: grid; gap: 0; }
       .ongoing-item { border-top: 1px solid var(--line); padding: 22px 0 12px; }
       .ongoing-item p:last-child { margin-bottom: 0; }
       .news-list strong { color: #192a40; }
-      .result-preview { background: var(--blue-soft); text-align: center; }
-      .result-preview-inner { width: 100%; padding: 18px; }
-      .result-kicker { margin: 0 0 12px; color: var(--blue); font-size: .75rem; font-weight: 750; letter-spacing: .08em; }
-      .result-number { margin: 0 0 8px; color: var(--blue-dark); font-size: clamp(1.4rem, 3vw, 2.25rem); font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
-      .result-number span { color: var(--blue); font-weight: 400; }
-      .result-preview figcaption { color: #344252; font-size: .9rem; font-weight: 650; }
-      .result-context { margin: 8px 0 0; color: var(--muted); font-size: .78rem; }
       .paper-links a[aria-disabled="true"] { color: var(--muted); cursor: default; }
       @media (max-width: 780px) { .research-grid { grid-template-columns: 1fr; gap: 12px; } }
       @media (max-width: 600px) { .topbar-inner { gap: 12px; } .topbar nav { gap: 10px; flex-wrap: wrap; justify-content: flex-end; } .site-name { font-size: .92rem; } .footer-inner { gap: 12px; } }
@@ -191,17 +185,14 @@
             <article class="research-card">
               <h3>Reliable AI Agents</h3>
               <p>Long-horizon GUI agents, action readiness, temporal precondition learning, and reliable task execution.</p>
-              <span class="research-context">NUS · AAAI 2027</span>
             </article>
             <article class="research-card">
               <h3>Multimodal Reasoning &amp; Agent Interfaces</h3>
               <p>Visual reasoning, task-conditioned information utility, and adaptive interfaces for human-agent interaction.</p>
-              <span class="research-context">JHU · HKU</span>
             </article>
             <article class="research-card">
               <h3>Efficient Machine Learning</h3>
               <p>Spatiotemporal forecasting, state-space models, diffusion models, and knowledge distillation.</p>
-              <span class="research-context">ICT, CAS · KBS · ICCV</span>
             </article>
           </div>
         </section>
@@ -245,13 +236,10 @@
 
           <div class="publication-list">
             <article class="publication publication-aaai">
-              <figure class="publication-image result-preview" aria-label="Summary of reported premature-commitment rates">
-                <div class="result-preview-inner">
-                  <p class="result-kicker">TCPL · AAAI 2027</p>
-                  <p class="result-number">42.1% <span aria-hidden="true">→</span> 12.6%</p>
-                  <figcaption>Premature-commitment rate</figcaption>
-                  <p class="result-context">Across four interactive environments</p>
-                </div>
+              <figure class="publication-image">
+                <figcaption style="color: var(--muted); font-size: 0.89rem;">
+                  Figure coming soon
+                </figcaption>
               </figure>
               <div class="publication-copy">
                 <span class="paper-label">Co-first Author (Listed First)</span>
@@ -270,10 +258,9 @@
                   <a aria-disabled="true" title="Coming soon">[code]</a>
                 </div>
                 <p class="paper-note">
-                  We introduce Temporal Counterfactual Precondition Learning (TCPL)
-                  to distinguish action availability from task readiness, reducing
-                  premature commitments from <strong>42.1% to 12.6%</strong> across
-                  four interactive environments without retraining the underlying GUI agent.
+                  We learn a lightweight readiness critic from temporal
+                  counterfactual state pairs to reduce premature commitment
+                  actions in long-horizon GUI workflows.
                 </p>
               </div>
             </article>
